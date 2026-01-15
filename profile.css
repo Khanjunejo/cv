@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    font-family: Arial, sans-serif;
+}
+
+
+.profile-container {
+    display: flex;                
+    align-items: center;          
+    justify-content: flex-start; 
+    padding: 30px 50px;
+    gap: 200px;
+}
+
+
+.circle-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;          
+    object-fit: cover;           
+    border: 3px solid #00e6c3;  
+}
+
+
+.profile-text h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #00e6c3;  
+}
+
+.profile-text h3 {
+    margin: 5px 0 0 0;
+    font-size: 18px;
+    color: #ffffff;  
+}
+.profile-text p {
+    margin: 5px 0 15px 0;
+    color: #b5b5b5;   /* Location color */
+}
+
+/* Download button */
+.download-btn {
+    background-color: #00e6c3;
+    color: #752c2c;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background-color: #00bfa0;
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+    .profile-container {
+        flex-direction: column;  /* Stack image and text */
+        text-align: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .circle-image {
+        margin-top: 10px;
+    }
+
+    .download-btn {
+        margin-top: 15px;
+    }
+}
